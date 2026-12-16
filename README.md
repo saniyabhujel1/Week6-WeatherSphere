@@ -1,56 +1,93 @@
-# WeatherSphere 🌤️
+# WeatherSphere – React Weather Application
 
-WeatherSphere is a weather forecast application developed using React. It allows users to check current weather information for different cities.
+WeatherSphere is a multi-page weather application developed using React. It allows users to check current weather information for different cities around the world using the OpenWeatherMap API. The application provides a simple interface, city selection, and additional pages for information and contact.
 
 ## Features
-- Select different cities.
-- View temperature, humidity, and weather conditions.
-- Switch between Celsius and Fahrenheit.
-- Save preferences using Local Storage.
-- Navigate between Home, About, and Contact pages.
+
+- **Current Weather:** Displays weather information using the OpenWeatherMap API.
+- **City Dropdown:** Allows users to select different cities, including Kathmandu, Dhangadhi, Biratnagar, Sydney, Beijing, and Seoul.
+- **Weather Details:** Displays temperature, humidity, and weather conditions.
+- **Multiple Pages:** Includes Home, About, and Contact pages.
+- **React Router:** Provides navigation between application pages.
+- **Light and Dark Mode:** Allows users to switch between light and dark themes.
+- **Local Storage:** Saves the selected theme preference in the browser.
+- **Responsive Design:** Provides a user-friendly interface across different screen sizes.
 
 ## Technologies Used
+
 - React.js
 - JavaScript
-- HTML
-- CSS
-- React Router
+- HTML5
+- CSS3
+- React Router DOM
 - OpenWeatherMap API
-- Local Storage
 - Firebase Hosting
+- Local Storage
+- Vite
 
-## Installation
+## Project Structure
 
-1. Clone the repository:
+```text
+WeatherSphere/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+│
+├── .env
+├── .gitignore
+├── index.html
+├── package.json
+└── README.md
+```
 
-   ```bash
-   git clone https://github.com/saniyabhujel1/WeatherSphere-.git
-   ```
+## Installation and Setup
 
-2. Install dependencies:
+### 1. Clone the Repository
 
-   ```bash
-   npm install
-   ```
+```bash
+git clone https://github.com/saniyabhujel1/Week6-WeatherSphere.git
+```
 
-3. Create a `.env` file and add your API key:
+### 2. Navigate to the Project Folder
 
-   ```env
-   VITE_WEATHER_API_KEY=your_openweathermap_api_key
-   ```
+```bash
+cd WeatherSphere
+```
 
-   Keep your real `.env` file private. Do not commit API keys to GitHub. The `.env` file is ignored by Git; use `.env.example` as a template if you need to document the required variable.
+### 3. Install Dependencies
 
-4. Start the application:
+```bash
+npm install
+```
+### 4. Configure the API Key
 
-   ```bash
-   npm run dev
-   ```
+Create a `.env` file in the root directory and add your OpenWeatherMap API key:
 
-## Live Demo
+```env
+VITE_OPENWEATHER_API_KEY=your_api_key_here
 
-[WeatherSphere] https://weathersphere-59717.web.app
+### 5. Run the Application
 
-## Author
+```bash
+npm run dev
+```
 
-Developed as a React development assignment.
+Open the local URL provided by Vite in your browser.
+
+## API Integration
+
+WeatherSphere uses the OpenWeatherMap API to retrieve current weather information. When a user selects a city, the application requests weather data from the API and displays the returned information.
+
+## Deployment
+
+The application is deployed using Firebase Hosting.
+
+## Conclusion
+
+WeatherSphere demonstrates the development of a multi-page React application with API integration, reusable components, navigation, and user preference management. It provides an easy way to explore weather information for different cities through a simple and responsive interface.
